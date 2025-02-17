@@ -1,6 +1,6 @@
 <ul>
 <li>
-[JavaDoc](https://github.com/KacBoh/zse-docs-gh/wiki/JavaDoc)
+{[JavaDoc](https://github.com/KacBoh/zse-docs-gh/wiki/JavaDoc)}
 </li>
 <li>
 [PyDoc](https://github.com/KacBoh/zse-docs-gh/wiki/PyDoc)
