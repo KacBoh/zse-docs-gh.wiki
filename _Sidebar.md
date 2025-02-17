@@ -1,4 +1,4 @@
-
+ - [Spis Treści](https://github.com/KacBoh/zse-docs-gh/wiki/Spis-tre%C5%9Bci)
  - [JavaDoc](https://github.com/KacBoh/zse-docs-gh/wiki/JavaDoc)
  - [PyDoc](https://github.com/KacBoh/zse-docs-gh/wiki/PyDoc)
  - [Sphinx](https://github.com/KacBoh/zse-docs-gh/wiki/Sphinx)
