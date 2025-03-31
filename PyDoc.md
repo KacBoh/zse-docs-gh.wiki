@@ -3,14 +3,21 @@ Link: [https://docs.python.org/3/library/pydoc.html](https://docs.python.org/3/l
 ## Instalacja
 To narzędzie jest dostępne jako moduł ~~do instalacji z managera pakietów `pip`~~ <span style="color:red">dołączony do Interpretera</span>. przez twórców Python'a
 
-`pip install sphinx`
+~~`pip install pydoc`~~
 
-`python3 -m pip install sphinx`
+~~`python3 -m pip install pydoc`~~
 
 ## Użycie
-`sphinx-quickstart`
+Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 
-`sphinx-build -b [format] [sourcedir] [builddir]`
+`pydoc -w MojaKlasa`
 
-`sphinx-build -b html katalogKlas mojaDokumentacja`
+`pydoc -w MojModul/MojaKlasa`
+
+Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
+`python3 -m pydoc -w MojaKlasa`
+
+`python3 -m pydoc -w MojModul/MojaKlasa`
 ## Wynik
+
+
