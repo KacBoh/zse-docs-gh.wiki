@@ -6,6 +6,6 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `phar` przez ?społecz
 ## Użycie
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 
-`sphinx-build -b [format] [sourcedir] [builddir]`
 
 ## Wynik
+![wynik php](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyQwZSg5p0Gq6t5y9NIY9zlbUpTxI-vwvULQ&s)
