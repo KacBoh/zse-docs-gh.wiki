@@ -9,4 +9,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
 `javadoc *.java`
 ## Wynik
-![wynik](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTABbXr4i-QODqhy7tofHYmTYh05rYPktzacw&s)
+![wynik](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5wyPHkU4_9ONMGnp2g_6CxZQtfbKQRLGKyJWLwe5nGeMOqFFQKQJBWfebGJZOapALoRM&usqp=CAU)
